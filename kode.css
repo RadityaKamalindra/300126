@@ -1,0 +1,98 @@
+h1{
+    color: blue;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 20px;
+    border-bottom: 2px solid;
+    padding: 10px;
+
+}
+
+.bgimage {
+    background: url(https://i.pinimg.com/736x/ca/b5/a3/cab5a31177bd1a27c044de67dedb60d0.jpg) no-repeat center center fixed;
+    background-size: cover;
+    height: 400px;
+}
+
+.Gradient1 {
+    background: linear-gradient(to right, black, grey, white);
+}
+
+.Gradient2 {
+    background: linear-gradient(to left bottom, red, orange, yellow, green, blue, indigo, violet);
+}
+
+body{
+    background-color: rgb(123, 122, 122);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #171616;
+            border-radius: 5px;
+            background-color: #fffffb;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            margin-top: 20vh;
+            margin-bottom: 20vh;
+}
+p{
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333333;
+    text-align: center;
+    margin: 10px 20px;
+
+}
+
+#title{
+    color: green;
+    text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 30px;
+    text-align: center;
+
+}
+
+.intro{
+   background-color: rgb(204, 204, 204);
+}
+
+.red {
+    color: red;
+}
+
+.brown {
+    color: brown;
+}
+
+.yellow {
+    color: yellow;
+}
+
+.content {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444444;
+    text-align: justify;
+    margin: 15px 25px;
+}   
+
+.article p{
+    margin-bottom: 15px;
+}
+
+section.content {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+
